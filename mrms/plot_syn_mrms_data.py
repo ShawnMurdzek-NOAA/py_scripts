@@ -72,7 +72,7 @@ def compute_mrms_cref(path, time):
     """
 
     # Create list of files
-    files = glob.glob(f"{path}/*{time[:8]}-{time[8:]}*grib2")
+    files = glob.glob(f"{path}/MergedReflectivityQC_*{time[:8]}-{time[8:]}*grib2")
     files.sort()
 
     # Open a sample file
